@@ -1,0 +1,9 @@
+{
+  "endpoint": "https://YOUR_RECEIVER_HOST:8443",
+  "ca_pem_path": "tools/ca-cert.pem",
+  "ssh_host": "user@YOUR_SERVER_HOST",
+  "remote_env_path": "/etc/recorder-receiver/env",
+  "token_name": "RECORDER_TOKEN",
+  "serial_port": "/dev/cu.usbmodem101",
+  "serial_timeout_seconds": 2.0
+}

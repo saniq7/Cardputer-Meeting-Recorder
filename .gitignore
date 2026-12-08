@@ -1,0 +1,62 @@
+# Sensitive files - NEVER commit these
+tools/ca-cert.pem
+server/receiver-leaf.pem
+server/.env
+server/*.key
+server/*.pem
+server/env
+/etc/recorder-receiver/
+
+# Build artifacts
+firmware/.pio/
+firmware/dist/
+firmware/.pio/
+*.bin
+*.elf
+*.map
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+
+# Test artifacts
+artifacts/
+
+# Internal ops/planning (contains sensitive server info)
+.omx/
+
+# Chat logs (internal conversations with sensitive info)
+chats/
+
+# PlatformIO
+.pio/
+.pioenvs/
