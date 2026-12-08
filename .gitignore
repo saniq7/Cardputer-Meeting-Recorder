@@ -1,9 +1,11 @@
 # Sensitive files - NEVER commit these
-tools/ca-cert.pem
-server/receiver-leaf.pem
+# tools/ca-cert.pem and server/receiver-leaf.pem are TEMPLATES - they are committed
+# Replace them with your own certificates before provisioning
 server/.env
 server/*.key
 server/*.pem
+!server/receiver-leaf.pem
+!tools/ca-cert.pem
 server/env
 /etc/recorder-receiver/
 
